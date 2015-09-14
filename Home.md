@@ -25,5 +25,9 @@ Press the button and power up the target board. If target board power up and not
 ## Memory Mapping:
 ![Memory Map](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/memory_mapping.JPG)
 
-## Reference Document:
+## Reference Documents:
+[Boot Loader through SCI](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/r01an1424et0100_rl78g13.pdf)  
+[Flash Self-Programming Library Type01 Ver.2.21 for the CC-RL compiler
+](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/r20ut3470ej0100_rl78.pdf)  
 [How to Divide Boot and Flash Areas(CC-RL)](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/How%20to%20Divide%20Boot%20and%20Flash%20Areas(CC-RL)%20-%20r20ut3475ej0100_ccrl.pdf)  
+[Self RAM list of Flash Self-Programming Library for RL78 Family](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/r20ut2944ej0200_rl78.pdf) 
