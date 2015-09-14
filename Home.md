@@ -26,3 +26,4 @@ Press the button and power up the target board. If target board power up and not
 ![Memory Map](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/memory_mapping.JPG)
 
 ## Reference Document:
+[How to Divide Boot and Flash Areas(CC-RL)](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/How%20to%20Divide%20Boot%20and%20Flash%20Areas(CC-RL)%20-%20r20ut3475ej0100_ccrl.pdf)  
