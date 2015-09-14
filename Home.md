@@ -23,7 +23,6 @@ Button: P50/INTP1
 Press the button and power up the target board. If target board power up and not detect button trigger at the first place, then will direct goto flash area (application code).
 
 ## Memory Mapping:
-![My Unicorn](https://github.com/unicorn.png).
-renesas-bootloader-ccrl/doc/memory_mapping.JPG
+![Memory Map](https://github.com/jinlong80/renesas-bootloader-ccrl/blob/master/doc/memory_mapping.JPG)
 
 ## Reference Document:
